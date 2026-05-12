@@ -140,7 +140,7 @@
 
             <div class="border border-gray-100 rounded-xl p-4">
                 <p class="text-xs text-gray-400 mb-1">Email</p>
-                <p class="font-medium text-gray-800">aldamaitasalwasal@example.com</p>
+                <p class="font-medium text-gray-800">aldamaitasalwasal@gmail.com</p>
             </div>
 
         </div>
